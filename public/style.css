@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-left: 10%;
+    padding-right: 10%;
+    text-align: left;
+}
+h1 {
+    color: #bb86fc;
+    text-align: center;
+}
+h2 {
+    color: #03dac6;
+    text-align: left;
+}
+p, address, a {
+    color: #e0e0e0;
+    text-align: left;
+}
+a {
+    text-decoration: none;
+    color: #03dac6;
+}
+a:hover {
+    text-decoration: underline;
+}
